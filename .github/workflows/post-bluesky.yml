@@ -3,10 +3,10 @@ name: Post to BlueSky
 on:
   schedule:
     # BEGIN AUTO-GENERATED SCHEDULE (updated daily by scripts/reschedule-bluesky.ts — do not hand-edit)
-    - cron: "50 19 * * *"
-    - cron: "19 21 * * *"
-    - cron: "18 1 * * *"
-    - cron: "12 6 * * *"
+    - cron: "57 17 * * *"
+    - cron: "29 20 * * *"
+    - cron: "12 1 * * *"
+    - cron: "23 4 * * *"
     # END AUTO-GENERATED SCHEDULE
   workflow_dispatch:
 
